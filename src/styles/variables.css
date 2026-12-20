@@ -1,0 +1,100 @@
+/* ==========================================================================
+   VINTAGE RUSTIC WEDDING PALETTE & SYSTEM VARIABLES
+   Brand: Wedding Designer App — Tagline: "New Decor"
+   Colors: Honey Orange Palette (#FFFDF1, #FFCE99, #FF9644, #562F00)
+   ========================================================================== */
+
+:root {
+  /* Brand Honey Orange Palette */
+  --color-warm-white: #FFFDF1;
+  --color-peach: #FFCE99;
+  --color-bright-orange: #FF9644;
+  --color-deep-brown: #562F00;
+  
+  /* Harmonizing Rustic Accents */
+  --color-honey-gold: #E68A00;
+  --color-amber: #D97706;
+  --color-burnt-sienna: #8C3E00;
+  --color-kraft-tan: #EEDBBE;
+  --color-parchment: #F8F3E6;
+  --color-terracotta: #D36B39;
+  --color-sage-accent: #7A8450;
+  --color-rose-gold: #E8A87C;
+  
+  /* Chalkboard Textures & Tones */
+  --color-chalkboard: #1E1B18;
+  --color-chalkboard-card: #27231E;
+  --color-chalk-white: #F4EFE6;
+  --color-chalk-yellow: #F9E79F;
+  --color-chalk-peach: #FFD3B6;
+  --color-chalk-dust: rgba(255, 255, 255, 0.08);
+
+  /* Light Mode Semantics (Default) */
+  --bg-app: #FFFDF1;
+  --bg-sidebar: #FFF9E8;
+  --bg-card: #FFFFFF;
+  --bg-card-subtle: #FFF5E5;
+  --bg-elevated: #FFFFFF;
+  --bg-overlay: rgba(30, 27, 24, 0.65);
+  
+  --text-main: #3E2200;
+  --text-heading: #562F00;
+  --text-muted: #7E5833;
+  --text-chalk: #F4EFE6;
+  --text-inverse: #FFFDF1;
+
+  --border-rustic: #ECCEA9;
+  --border-strong: #D4A373;
+  --border-accent: #FF9644;
+  --border-chalk: rgba(255, 255, 255, 0.18);
+  
+  --shadow-warm-sm: 0 2px 8px rgba(86, 47, 0, 0.06);
+  --shadow-warm-md: 0 8px 24px rgba(86, 47, 0, 0.09);
+  --shadow-warm-lg: 0 16px 40px rgba(86, 47, 0, 0.12);
+  --shadow-glow: 0 0 20px rgba(255, 150, 68, 0.35);
+
+  /* Layout Spacing */
+  --sidebar-width: 275px;
+  --header-height: 70px;
+  --border-radius-sm: 6px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 20px;
+  --border-radius-pill: 9999px;
+
+  /* Typography */
+  --font-heading: 'Cinzel', 'Playfair Display', Georgia, serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-hand: 'Caveat', 'Marck Script', cursive;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Dark Mode (Cozy Vintage Espresso / Nightfall Chalkboard) */
+[data-theme="dark"] {
+  --bg-app: #18120C;
+  --bg-sidebar: #1E1610;
+  --bg-card: #241A12;
+  --bg-card-subtle: #2B1E15;
+  --bg-elevated: #33241A;
+  --bg-overlay: rgba(0, 0, 0, 0.85);
+
+  --text-main: #F7E7D2;
+  --text-heading: #FFD4A3;
+  --text-muted: #BFA791;
+  --text-chalk: #FFF8EE;
+  --text-inverse: #18120C;
+
+  --border-rustic: #453022;
+  --border-strong: #614430;
+  --border-accent: #FF9644;
+  --border-chalk: rgba(255, 206, 153, 0.25);
+
+  --shadow-warm-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-warm-md: 0 8px 24px rgba(0, 0, 0, 0.55);
+  --shadow-warm-lg: 0 16px 40px rgba(0, 0, 0, 0.7);
+  --shadow-glow: 0 0 25px rgba(255, 150, 68, 0.45);
+}
