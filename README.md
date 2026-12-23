@@ -38,7 +38,7 @@ Wedding-Designer/
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone  https://parinithapasupuleti22-lab.github.io/Wedding-Designer/
    ```
 
 2. Open the project folder:
